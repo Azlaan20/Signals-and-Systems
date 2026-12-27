@@ -23,3 +23,7 @@ Each `Lab N/` folder contains the live script (`.mlx`) or Simulink model (`.slx`
 Lab 13 includes the filter designs (`.fda`) and the audio data used.
 
 Requires MATLAB with Simulink and the Signal Processing Toolbox.
+
+## Licence
+
+No licence has been chosen. Please ask before reusing the code.
